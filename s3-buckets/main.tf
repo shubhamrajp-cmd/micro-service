@@ -3,7 +3,7 @@ provider "aws" {
 }
 
 resource "aws_s3_bucket" "bucket1" {
-  bucket = "s3-bucket-1-govind-kemla1"
+  bucket = "s3-bucket-1-Shubham2403"  #(To create new buket, we don't need to create one first)
 
   tags = {
     Name        = "s3-bucket"
@@ -17,7 +17,7 @@ resource "aws_s3_bucket_versioning" "bucket1_versioning" {
     status = "Enabled"
   }
 }
-
+##############################################################
 resource "aws_s3_bucket" "bucket2" {
   bucket = "s3-bucket-2-govind-kemla1"
 
